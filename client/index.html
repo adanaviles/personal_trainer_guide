@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CrossFit Overtraining Check</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>CrossFit Overtraining Check</h1>
+      <p class="sub">Pick exercises, log reps, rounds, and optionally weight + 1RM (kg). Load is scaled by intensity: same reps at higher % of your 1RM count more toward overtraining.</p>
+    </header>
+
+    <p class="section-label">Your workout</p>
+    <div id="exercises"></div>
+    <div class="actions">
+      <button type="button" class="btn btn-ghost" id="btn-add">+ Add exercise</button>
+      <button type="button" class="btn btn-primary" id="btn-check">Check overtraining</button>
+    </div>
+
+    <div id="result"></div>
+
+    <div id="muscle-diagram-wrap" class="muscle-diagram-wrap" aria-hidden="true" hidden>
+      <p class="section-label">Muscle map</p>
+      <div class="muscle-diagram-legend">
+        <span class="legend-item legend-ok"><span class="legend-dot"></span> OK</span>
+        <span class="legend-item legend-warn"><span class="legend-dot"></span> Overtraining</span>
+      </div>
+      <div id="muscle-diagram" class="muscle-diagram" role="img" aria-label="Body muscle map colored by overtraining"></div>
+    </div>
+  </div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

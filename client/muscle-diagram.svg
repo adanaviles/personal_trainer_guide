@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 420" class="muscle-diagram-svg" aria-label="Body muscle map">
+  <defs>
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="1" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <!-- Front view -->
+  <g class="view view-front" transform="translate(0,0)">
+    <text x="58" y="16" class="view-label">Front</text>
+    <path data-muscle="chest" class="muscle-region" d="M72 48 L108 48 L116 92 L98 96 L82 96 L62 92 Z"/>
+    <path data-muscle="shoulders" class="muscle-region" d="M52 52 L72 48 L72 72 L52 76 Z M108 48 L128 52 L128 76 L108 72 Z"/>
+    <path data-muscle="arms" class="muscle-region" d="M42 76 L52 72 L56 152 L46 156 Z M128 72 L138 76 L134 156 L124 152 Z"/>
+    <path data-muscle="core" class="muscle-region" d="M66 96 L94 98 L94 182 L66 182 Z M94 98 L114 98 L114 182 L94 182 Z"/>
+    <path data-muscle="legs" class="muscle-region" d="M66 182 L86 182 L88 348 L70 354 Z M86 182 L106 182 L108 354 L90 348 Z M106 182 L126 182 L128 348 L110 354 Z M126 182 L146 182 L150 354 L132 348 Z"/>
+  </g>
+  <!-- Back view -->
+  <g class="view view-back" transform="translate(160,0)">
+    <text x="62" y="16" class="view-label">Back</text>
+    <path data-muscle="back" class="muscle-region" d="M72 48 L108 48 L114 92 L96 96 L80 96 L64 92 Z"/>
+    <path data-muscle="shoulders" class="muscle-region" d="M52 52 L72 48 L72 76 L52 72 Z M108 48 L128 52 L128 72 L108 76 Z"/>
+    <path data-muscle="arms" class="muscle-region" d="M42 72 L52 76 L46 156 L36 152 Z M128 76 L138 72 L144 152 L134 156 Z"/>
+    <path data-muscle="core" class="muscle-region" d="M66 96 L114 96 L114 182 L66 182 Z"/>
+    <path data-muscle="glutes" class="muscle-region" d="M68 182 L92 180 L96 238 L84 244 L68 238 Z M92 180 L114 180 L118 244 L106 238 L96 238 Z M114 180 L136 182 L140 244 L118 244 Z"/>
+    <path data-muscle="legs" class="muscle-region" d="M68 244 L86 246 L84 354 L68 350 Z M86 246 L106 246 L104 354 L86 354 Z M106 246 L126 246 L126 354 L108 354 Z M126 244 L146 246 L148 350 L132 354 Z"/>
+  </g>
+</svg>
